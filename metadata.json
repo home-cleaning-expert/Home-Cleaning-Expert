@@ -1,0 +1,6 @@
+{
+  "name": "Home Cleaning Expert",
+  "description": "Professional home deep cleaning, tile & floor scrubbing, carpet shampooing, kitchen, bathroom, and sofa cleaning services in Noida, Greater Noida, Ghaziabad, and Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
